@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-labelledby="og-title og-desc">
+  <title id="og-title">Bhairam — Interactive 3D Furniture Configurator &amp; Room Planner</title>
+  <desc id="og-desc">Customize materials, finishes, colours, and millimetre dimensions in live 3D before ordering.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#8b5e3c" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#1a1816" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#1a1816" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect x="740" y="130" width="350" height="370" rx="4" fill="#241f1b" stroke="#52463c" stroke-width="1.5" />
+  <rect x="795" y="185" width="240" height="250" rx="3" fill="#5c3d2e" />
+  <line x1="915" y1="185" x2="915" y2="435" stroke="#1a1816" stroke-width="2" />
+  <rect x="896" y="292" width="5" height="36" rx="2" fill="#c4a574" />
+  <rect x="929" y="292" width="5" height="36" rx="2" fill="#c4a574" />
+  <ellipse cx="915" cy="455" rx="135" ry="14" fill="#0d0c0b" fill-opacity="0.55" />
+  <text x="90" y="175" fill="#a89988" font-family="system-ui, -apple-system, sans-serif" font-size="18" letter-spacing="5">BHAIRAM · BHAIRAM.IN</text>
+  <text x="90" y="265" fill="#faf8f5" font-family="Georgia, serif" font-size="56" font-weight="500">Experience Furniture</text>
+  <text x="90" y="335" fill="#faf8f5" font-family="Georgia, serif" font-size="56" font-weight="500">in 3D Before You Buy.</text>
+  <text x="90" y="405" fill="#d0c7b8" font-family="system-ui, -apple-system, sans-serif" font-size="23">Interactive 3D Configurator · Material &amp; Millimetre Sizing · 3D Room Planner</text>
+  <rect x="90" y="460" width="230" height="48" rx="3" fill="#faf8f5" />
+  <text x="205" y="491" fill="#1a1816" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Explore 3D Configurator</text>
+</svg>

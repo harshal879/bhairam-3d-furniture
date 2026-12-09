@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" fill="none" role="img" aria-label="Linea TV Unit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2efe9" />
+      <stop offset="100%" stop-color="#e5dfd4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)" />
+  
+        <rect x="55" y="220" width="290" height="95" rx="3" fill="#5c3d2e" />
+        <rect x="75" y="238" width="90" height="58" rx="2" fill="#1a1816" fill-opacity="0.14" />
+        <rect x="178" y="238" width="145" height="58" rx="2" fill="#1a1816" fill-opacity="0.08" />
+        <rect x="78" y="315" width="12" height="26" fill="#5c3d2e" />
+        <rect x="310" y="315" width="12" height="26" fill="#5c3d2e" />
+        <ellipse cx="200" cy="354" rx="145" ry="10" fill="#1a1816" fill-opacity="0.08" />
+</svg>

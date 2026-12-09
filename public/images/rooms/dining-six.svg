@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" role="img" aria-label="Dining for Six Mood Board">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4cbb8" />
+      <stop offset="100%" stop-color="#c4a574" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="#f2efe9" />
+  <rect width="640" height="480" fill="url(#rbg)" />
+  
+      <polygon points="80,320 320,250 560,320 320,390" fill="#f5f2ed" stroke="#b8a898" stroke-width="1.5" />
+      <ellipse cx="320" cy="275" rx="115" ry="38" fill="#c4a574" />
+      <circle cx="215" cy="240" r="18" fill="#5c3d2e" />
+      <circle cx="425" cy="240" r="18" fill="#5c3d2e" />
+      <circle cx="265" cy="325" r="18" fill="#5c3d2e" />
+      <circle cx="375" cy="325" r="18" fill="#5c3d2e" />
+</svg>

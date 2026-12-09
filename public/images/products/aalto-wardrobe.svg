@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" fill="none" role="img" aria-label="Aalto Wardrobe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2efe9" />
+      <stop offset="100%" stop-color="#e5dfd4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)" />
+  
+        <rect x="115" y="65" width="170" height="320" rx="3" fill="#5c3d2e" />
+        <line x1="200" y1="65" x2="200" y2="385" stroke="#1a1816" stroke-opacity="0.22" stroke-width="2" />
+        <rect x="180" y="205" width="5" height="34" rx="2" fill="#c4a574" />
+        <rect x="215" y="205" width="5" height="34" rx="2" fill="#c4a574" />
+        <ellipse cx="200" cy="402" rx="95" ry="10" fill="#1a1816" fill-opacity="0.08" />
+</svg>

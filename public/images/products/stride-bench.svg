@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" fill="none" role="img" aria-label="Stride Bench">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2efe9" />
+      <stop offset="100%" stop-color="#e5dfd4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)" />
+  
+        <path d="M125 145 Q200 105 275 145 L268 235 L132 235 Z" fill="#c4a574" />
+        <rect x="128" y="235" width="144" height="26" rx="4" fill="#c4a574" fill-opacity="0.88" />
+        <rect x="138" y="261" width="11" height="96" rx="2" fill="#5c3d2e" />
+        <rect x="251" y="261" width="11" height="96" rx="2" fill="#5c3d2e" />
+        <ellipse cx="200" cy="370" rx="75" ry="9" fill="#1a1816" fill-opacity="0.08" />
+</svg>

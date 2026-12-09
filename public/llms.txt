@@ -1,0 +1,27 @@
+# Bhairam — 3D Furniture Configurator
+
+> Interactive browser-based 3D furniture visualization, customization, and room planning platform for furniture brands, retailers, interior designers, and buyers. Founded by Harshal Bhairam.
+
+- Website: https://bhairam.in/
+- Currency: INR (₹)
+- Dimension scale convention: Millimetres (mm) in product specs; Three.js 3D scene units in metres (mm ÷ 1000).
+
+## Primary Pages
+
+- [Home & Live 3D Demo](https://bhairam.in/): Overview, live Aalto Wardrobe 3D configurator, features, use cases, roadmap, founder story, and platform FAQs.
+- [3D Furniture Catalogue](https://bhairam.in/shop): Filterable catalogue of 14 furniture items across 8 categories (Wardrobes, Sofas, Beds, Tables, Chairs, Storage, TV Units, Office).
+- [3D Room Planner](https://bhairam.in/configurator): Interactive Three.js room layout workspace with pre-built room presets, drag-and-drop placement, material swapping, and live INR totals.
+- [3D Room Ideas](https://bhairam.in/rooms): Starter room presets (Modern Living 5.5m × 4.5m, Calm Bedroom 4.2m × 3.8m, Empty Studio 5.0m × 4.0m).
+- [Interior Inspiration](https://bhairam.in/inspiration): Curated room mood boards (Soft Living Corner, Quiet Bedroom, Dining for Six, Focused Work Nook).
+- [Quote & Early Access Enquiry](https://bhairam.in/enquiry): Request product/room pricing quotes or B2B early access.
+
+## Configurable Catalogue Highlights
+
+- [Aalto Wardrobe](https://bhairam.in/product/aalto-wardrobe): Modular wardrobe (1800 × 2100 × 600 mm, configurable width/height/depth), from ₹24,999.
+- [Aria Sofa](https://bhairam.in/product/aria-sofa): Low-profile three-seater (2200 × 820 × 900 mm), ₹42,999.
+- [Aura Bed](https://bhairam.in/product/aura-bed): Queen bed with upholstered headboard (1600 × 1100 × 2100 mm), ₹38,999.
+- [Avana Dining Table](https://bhairam.in/product/avana-dining-table): Configurable dining table for six (1800 × 750 × 900 mm), ₹28,999.
+- [Linea TV Unit](https://bhairam.in/product/linea-tv-unit): Low media console (1600 × 450 × 400 mm), ₹18,999.
+- [Nexus Desk](https://bhairam.in/product/nexus-desk): Configurable office desk (1400 × 750 × 700 mm), ₹16,999.
+- [Opus Chair](https://bhairam.in/product/opus-chair): Stackable dining chair (460 × 820 × 520 mm), ₹7,999.
+- [Zenith Coffee Table](https://bhairam.in/product/zenith-coffee): Oval coffee table (1100 × 400 × 600 mm), ₹12,999.

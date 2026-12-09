@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" role="img" aria-label="Modern Living 3D Room Layout">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8dfd0" />
+      <stop offset="100%" stop-color="#c4a574" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="#f2efe9" />
+  <rect width="640" height="480" fill="url(#rbg)" />
+  
+      <polygon points="80,320 320,250 560,320 320,390" fill="#f5f2ed" stroke="#b8a898" stroke-width="1.5" />
+      <rect x="220" y="215" width="190" height="65" rx="6" fill="#8a8580" />
+      <rect x="230" y="190" width="170" height="35" rx="4" fill="#6b6762" />
+      <ellipse cx="320" cy="315" rx="58" ry="20" fill="#c4a574" />
+</svg>

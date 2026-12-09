@@ -1,0 +1,49 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /cart
+Disallow: /view-in-room/
+
+Sitemap: https://bhairam.in/sitemap.xml
